@@ -1,0 +1,10 @@
+pickup_id,route_id,location,status,exception
+P005,R01,Bus Stand,Missed,Missed pickup
+P018,R02,Industrial Area,Missed,Missed pickup
+P021,R03,Market Area,Missed,Missed pickup
+P030,R03,Railway Station,Missed,Missed pickup
+P031,R04,Market Area,Missed,Missed pickup
+P038,R04,Industrial Area,Missed,Missed pickup
+P039,R04,Shopping Complex,Missed,Missed pickup
+P044,R05,Residential Area,Missed,Missed pickup
+P049,R05,Shopping Complex,Missed,Missed pickup

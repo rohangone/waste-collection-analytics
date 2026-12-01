@@ -1,0 +1,6 @@
+route_id,route_name,planned_pickups,completed_pickups,missed_pickups,total_waste_kg
+R05,South Zone,10,8,2,1274
+R02,East Zone,10,9,1,1253
+R01,Central Zone,10,9,1,1190
+R04,North Zone,10,7,3,1016
+R03,West Zone,10,8,2,976

@@ -1,0 +1,6 @@
+route_id,route_name,vehicle_id,driver_name
+R01,Central Zone,MH12AB1234,Amit
+R02,East Zone,MH12CD5678,Rahul
+R03,West Zone,MH12EF9012,Suresh
+R04,North Zone,MH12GH3456,Vikas
+R05,South Zone,MH12IJ7890,Karan
